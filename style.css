@@ -1,0 +1,536 @@
+/* =========================
+   BASIC RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0b0b0b;
+    color: #f5f5f5;
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+.navbar {
+    width: 100%;
+    padding: 22px 9%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(11, 11, 11, 0.95);
+    border-bottom: 1px solid #242424;
+    position: relative;
+    z-index: 10;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 48px;
+}
+
+.nav-links a {
+    color: #bdbdbd;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    padding: 5px 0;
+    border: none;
+    background: none;
+    border-radius: 0;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+    background: none;
+    border: none;
+    transform: none;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 90px 9%;
+    gap: 60px;
+}
+
+.hero-content {
+    max-width: 700px;
+    flex: 1;
+}
+
+.greeting {
+    color: #a8a8a8;
+    letter-spacing: 6px;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(52px, 7vw, 90px);
+    font-weight: 700;
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero h2 {
+    color: #c0c0c0;
+    font-size: clamp(20px, 2.2vw, 25px);
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    color: #999999;
+    font-size: 18px;
+    max-width: 600px;
+    margin-bottom: 38px;
+}
+
+
+/* =========================
+   HERO BUTTONS
+========================= */
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+a {
+    display: inline-block;
+    color: #d0d0d0;
+    text-decoration: none;
+    border: 1px solid #777777;
+    padding: 13px 25px;
+    border-radius: 6px;
+    background-color: #151515;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #000000;
+    background-color: #c0c0c0;
+    border-color: #ffffff;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   REAL 3D SPHERE CANVAS
+========================= */
+
+.hero-visual {
+    width: 420px;
+    height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+#silver-sphere {
+    display: block;
+    width: 100%;
+    height: 100%;
+    outline: none;
+}
+
+
+/* =========================
+   GENERAL SECTIONS
+========================= */
+
+.about,
+.skills,
+.contact,
+.projects {
+    padding: 110px 9%;
+    border-top: 1px solid #242424;
+}
+
+.about h2,
+.skills h2,
+.contact h2,
+.projects h2 {
+    font-size: 40px;
+    margin-bottom: 30px;
+    color: #e0e0e0;
+}
+
+.about p,
+.projects p {
+    max-width: 850px;
+    color: #a0a0a0;
+    font-size: 19px;
+    line-height: 1.9;
+}
+
+
+/* =========================
+   ABOUT SECTION - ENHANCED
+========================= */
+
+.about {
+    padding-top: 120px;
+    padding-bottom: 120px;
+}
+
+.about h2 {
+    font-size: clamp(36px, 4vw, 46px);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 38px;
+    position: relative;
+}
+
+.about h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 2px;
+    background: linear-gradient(to right, #eeeeee, #777777);
+    margin-top: 15px;
+}
+
+.about p {
+    max-width: 900px;
+    color: #b0b0b0;
+    font-size: 19px;
+    line-height: 2;
+    letter-spacing: 0.15px;
+}
+
+
+/* =========================
+   TECHNICAL SKILLS - ENHANCED
+========================= */
+
+.skills ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.skills li {
+    min-width: 170px;
+    text-align: center;
+    border: 1px solid #383838;
+    background: linear-gradient(145deg, #171717, #101010);
+    color: #d0d0d0;
+    padding: 20px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    letter-spacing: 0.4px;
+    transition: all 0.3s ease;
+}
+
+.skills li:hover {
+    border-color: #a0a0a0;
+    background: #202020;
+    color: #ffffff;
+    transform: translateY(-5px);
+}
+
+
+/* =========================
+   PROJECTS SECTION
+========================= */
+
+.projects-intro {
+    color: #a0a0a0;
+    font-size: 17px;
+    max-width: 750px;
+    margin-bottom: 45px;
+    line-height: 1.9;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    margin-top: 35px;
+}
+
+.project-card {
+    position: relative;
+    padding: 35px;
+    background: linear-gradient(145deg, #171717, #0e0e0e);
+    border: 1px solid #333333;
+    border-radius: 10px;
+    transition: all 0.35s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    border-color: #a0a0a0;
+    background: linear-gradient(145deg, #202020, #111111);
+}
+
+.project-status {
+    display: inline-block;
+    color: #c0c0c0;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    border: 1px solid #555555;
+    padding: 6px 12px;
+    border-radius: 4px;
+    margin-bottom: 22px;
+}
+
+.project-card h3 {
+    color: #f0f0f0;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    line-height: 1.4;
+}
+
+.project-card p {
+    color: #a5a5a5;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.project-tech span {
+    color: #c8c8c8;
+    background: #222222;
+    border: 1px solid #3d3d3d;
+    padding: 7px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    letter-spacing: 0.4px;
+}
+
+
+/* =========================
+   PROJECT GITHUB LINK
+========================= */
+
+.project-card .project-link {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 10px 18px;
+    border: 1px solid #777777;
+    border-radius: 5px;
+    color: #d0d0d0;
+    background-color: transparent;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.project-card .project-link:hover {
+    background-color: #d0d0d0;
+    color: #0b0b0b;
+    border-color: #d0d0d0;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   SOCIAL MEDIA BUTTONS
+========================= */
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.social-links a {
+    display: inline-block;
+    color: #d0d0d0;
+    text-decoration: none;
+    border: 1px solid #777777;
+    padding: 14px 28px;
+    border-radius: 6px;
+    background-color: #151515;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #000000;
+    background-color: #c0c0c0;
+    border-color: #ffffff;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid #242424;
+    color: #777777;
+    font-size: 14px;
+}
+
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 900px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 80px 7%;
+        gap: 40px;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        width: 320px;
+        height: 320px;
+    }
+
+    .about,
+    .skills,
+    .contact,
+    .projects {
+        padding: 75px 7%;
+    }
+
+    .about {
+        padding-top: 85px;
+        padding-bottom: 85px;
+    }
+
+    .about h2,
+    .skills h2,
+    .contact h2,
+    .projects h2 {
+        font-size: 34px;
+    }
+
+    .about p,
+    .projects p {
+        font-size: 17px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links {
+        gap: 24px;
+    }
+
+    .navbar {
+        padding: 18px 5%;
+    }
+}
+
+
+/* =========================
+   SMALL MOBILE SCREENS
+========================= */
+
+@media (max-width: 480px) {
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .project-card {
+        padding: 25px;
+    }
+
+    .project-card h3 {
+        font-size: 19px;
+    }
+
+    .project-card p {
+        font-size: 14px;
+    }
+
+}
+
+
+/* =========================
+   SCROLL REVEAL ANIMATIONS
+========================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* =========================
+   REDUCED MOTION
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}

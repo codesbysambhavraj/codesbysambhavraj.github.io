@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sambhav Raj | Developer Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- THREE.JS LIBRARY AND GLTF LOADER -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+    }
+    </script>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <header class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="greeting">HELLO, I'M</p>
+
+            <h1>Sambhav Raj</h1>
+
+            <h2>B.Tech CSE Student | Aspiring Software Developer</h2>
+
+            <p class="hero-description">
+                Exploring software development, artificial intelligence,
+                and emerging technologies. Passionate about learning,
+                building, and turning ideas into practical solutions.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="mailto:go2sambhav.sriv@gmail.com">
+                    Contact Me
+                </a>
+
+                <a href="https://github.com/codesbysambhavraj" target="_blank" rel="noopener noreferrer">
+                    Explore GitHub
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- 3D MOON CANVAS -->
+        <div class="hero-visual">
+            <canvas id="silver-sphere"></canvas>
+        </div>
+
+    </header>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am Sambhav Raj, a first-year B.Tech Computer Science
+            and Engineering student with a passion for technology,
+            software development, and artificial intelligence.
+
+            Currently, I am building a strong foundation in
+            programming and exploring modern development tools
+            and technologies. I enjoy learning through hands-on
+            experience, experimenting with new ideas, and
+            transforming concepts into practical projects.
+
+            I believe in continuous learning, creative problem-solving,
+            and staying curious about emerging technologies.
+            My goal is to grow as a software developer and
+            contribute to building meaningful technological solutions.
+        </p>
+
+    </section>
+
+
+    <!-- TECHNICAL SKILLS SECTION -->
+    <section class="skills" id="skills">
+
+        <h2>Technical Skills</h2>
+
+        <ul>
+            <li>C Programming</li>
+            <li>Python</li>
+            <li>HTML</li>
+            <li>Problem Solving</li>
+        </ul>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects" id="projects">
+
+        <h2>My Projects</h2>
+
+        <p class="projects-intro">
+            A collection of my learning journey, practical experiments,
+            and projects built while exploring software development
+            and emerging technologies.
+        </p>
+
+        <div class="project-grid">
+
+            <!-- PROJECT 1 -->
+            <div class="project-card">
+
+                <span class="project-status">Completed</span>
+
+                <h3>Personal Developer Portfolio</h3>
+
+                <p>
+                    A personal portfolio website built to showcase my
+                    profile, technical skills, and projects, featuring
+                    an interactive 3D Moon using Three.js.
+                </p>
+
+                <div class="project-tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>Three.js</span>
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 2 -->
+            <div class="project-card">
+
+                <span class="project-status">Completed</span>
+
+                <h3>Medical Store Management System</h3>
+
+                <p>
+                    A menu-driven application developed using C
+                    programming to manage medical store records
+                    and perform medicine-related operations.
+                    This project helped strengthen my understanding
+                    of programming logic and data management.
+                </p>
+
+                <div class="project-tech">
+                    <span>C Programming</span>
+                    <span>Structures</span>
+                    <span>Menu-driven Programming</span>
+                </div>
+
+                <!-- GITHUB REPOSITORY LINK -->
+                <a href="https://github.com/codesbysambhavraj/medical-store-management-c" target="_blank"
+                    rel="noopener noreferrer" class="project-link">
+                    View on GitHub →
+                </a>
+
+            </div>
+
+
+            <!-- PROJECT 3 -->
+            <div class="project-card">
+
+                <span class="project-status">Planned</span>
+
+                <h3>Smart Campus Lost &amp; Found</h3>
+
+                <p>
+                    A campus-based platform concept designed to help
+                    students report, discover, and recover lost
+                    belongings through a simple digital system.
+                </p>
+
+                <div class="project-tech">
+                    <span>C Programming</span>
+                    <span>Problem Solving</span>
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 4 -->
+            <div class="project-card">
+
+                <span class="project-status">In Progress</span>
+
+                <h3>Python Mini Projects</h3>
+
+                <p>
+                    A collection of small Python applications created
+                    to strengthen programming fundamentals, logical
+                    thinking, and practical coding skills.
+                </p>
+
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>Programming</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT AND SOCIAL LINKS -->
+    <section class="contact" id="contact">
+
+        <h2>Connect With Me</h2>
+
+        <div class="social-links">
+
+            <a href="mailto:go2sambhav.sriv@gmail.com">
+                Email
+            </a>
+
+            <a href="https://github.com/codesbysambhavraj" target="_blank" rel="noopener noreferrer">
+                GitHub
+            </a>
+
+            <a href="https://www.linkedin.com/in/rajsambhavcse" target="_blank" rel="noopener noreferrer">
+                LinkedIn
+            </a>
+
+            <a href="https://www.instagram.com/___iamsambhav___/" target="_blank" rel="noopener noreferrer">
+                Instagram
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© 2026 Sambhav Raj. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- CONNECT 3D JAVASCRIPT -->
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>
